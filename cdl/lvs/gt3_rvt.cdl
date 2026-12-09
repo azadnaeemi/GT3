@@ -353,6 +353,44 @@ XI0 SETN net9 net5 net7 vdd vss gt3_6t_nand3_x1_rvt
 .ends gt3_6t_dffasync_x1_rvt
 
 
+.subckt gt3_6t_dffasync_x2_rvt CLK D Q RESETN SETN vdd vss
+*.PININFO CLK:I D:I Q:O RESETN:I SETN:I vdd:B vss:B
+MM20 Q net53 vdd pmos_rvt WGAA=0.021u L=0.015u M=1
+MM18 net53 net54 vdd pmos_rvt WGAA=0.021u L=0.015u M=1
+MM16 Q net49 vdd pmos_rvt WGAA=0.021u L=0.015u M=1
+MM14 net49 net54 vdd pmos_rvt WGAA=0.021u L=0.015u M=1
+XI5 net13 net54 RESETN net21 vdd vss gt3_6t_nand3_x1_rvt
+XI4 net5 SETN net21 net54 vdd vss gt3_6t_nand3_x1_rvt
+XI3 CLK net9 net5 net13 vdd vss gt3_6t_nand3_x1_rvt
+XI2 net13 D RESETN net9 vdd vss gt3_6t_nand3_x1_rvt
+XI1 RESETN net7 CLK net5 vdd vss gt3_6t_nand3_x1_rvt
+XI0 SETN net9 net5 net7 vdd vss gt3_6t_nand3_x1_rvt
+MM21 Q net53 vss nmos_rvt WGAA=0.021u L=0.015u M=1
+MM19 net53 net54 vss nmos_rvt WGAA=0.021u L=0.015u M=1
+MM17 Q net49 vss nmos_rvt WGAA=0.021u L=0.015u M=1
+MM15 net49 net54 vss nmos_rvt WGAA=0.021u L=0.015u M=1
+.ends gt3_6t_dffasync_x2_rvt
+
+
+.subckt gt3_6t_dffasync_x4_rvt CLK D Q RESETN SETN vdd vss
+*.PININFO CLK:I D:I Q:O RESETN:I SETN:I vdd:B vss:B
+MM20 Q net53 vdd pmos_rvt WGAA=0.021u L=0.015u M=2
+MM18 net53 net54 vdd pmos_rvt WGAA=0.021u L=0.015u M=1
+MM16 Q net49 vdd pmos_rvt WGAA=0.021u L=0.015u M=2
+MM14 net49 net54 vdd pmos_rvt WGAA=0.021u L=0.015u M=1
+XI5 net13 net54 RESETN net21 vdd vss gt3_6t_nand3_x1_rvt
+XI4 net5 SETN net21 net54 vdd vss gt3_6t_nand3_x1_rvt
+XI3 CLK net9 net5 net13 vdd vss gt3_6t_nand3_x1_rvt
+XI2 net13 D RESETN net9 vdd vss gt3_6t_nand3_x1_rvt
+XI1 RESETN net7 CLK net5 vdd vss gt3_6t_nand3_x1_rvt
+XI0 SETN net9 net5 net7 vdd vss gt3_6t_nand3_x1_rvt
+MM21 Q net53 vss nmos_rvt WGAA=0.021u L=0.015u M=2
+MM19 net53 net54 vss nmos_rvt WGAA=0.021u L=0.015u M=1
+MM17 Q net49 vss nmos_rvt WGAA=0.021u L=0.015u M=2
+MM15 net49 net54 vss nmos_rvt WGAA=0.021u L=0.015u M=1
+.ends gt3_6t_dffasync_x4_rvt
+
+
 .subckt gt3_6t_ha_x1_rvt A B CON SN vdd vss
 *.PININFO A:I B:I CON:O SN:O vdd:B vss:B
 MM27 SN A net69 pmos_rvt WGAA=0.021u L=0.015u M=1
