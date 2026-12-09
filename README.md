@@ -1,8 +1,6 @@
 GT3 PDK
 
-This is the initial release for GT3 PDK with 65 standard cells. It is based on 3nm GAAFET.
-
-The standard-cell library also includes the asynchronous set/reset flip-flops gt3_6t_dffasync_x2_rvt and gt3_6t_dffasync_x4_rvt, and an LVT version of every standard cell (suffix _lvt) with its own Liberty, LEF and GDS.
+This is the release for GT3 PDK with 66 standard cells. It is based on 3nm GAAFET.
 
 If you use this PDK for publishing your work, we would appreciate citation of the following paper:
 
